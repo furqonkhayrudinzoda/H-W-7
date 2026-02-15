@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\Lesson-7\Lesson-7\bin\Debug\net10.0\Lesson-7.exe
+C:\Users\user\Desktop\Lesson-7\Lesson-7\bin\Debug\net10.0\Lesson-7.deps.json
+C:\Users\user\Desktop\Lesson-7\Lesson-7\bin\Debug\net10.0\Lesson-7.runtimeconfig.json
+C:\Users\user\Desktop\Lesson-7\Lesson-7\bin\Debug\net10.0\Lesson-7.dll
+C:\Users\user\Desktop\Lesson-7\Lesson-7\bin\Debug\net10.0\Lesson-7.pdb
+C:\Users\user\Desktop\Lesson-7\Lesson-7\obj\Debug\net10.0\Lesson-7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\Lesson-7\Lesson-7\obj\Debug\net10.0\Lesson-7.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\Lesson-7\Lesson-7\obj\Debug\net10.0\Lesson-7.AssemblyInfo.cs
+C:\Users\user\Desktop\Lesson-7\Lesson-7\obj\Debug\net10.0\Lesson-7.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Lesson-7\Lesson-7\obj\Debug\net10.0\Lesson-7.dll
+C:\Users\user\Desktop\Lesson-7\Lesson-7\obj\Debug\net10.0\refint\Lesson-7.dll
+C:\Users\user\Desktop\Lesson-7\Lesson-7\obj\Debug\net10.0\Lesson-7.pdb
+C:\Users\user\Desktop\Lesson-7\Lesson-7\obj\Debug\net10.0\Lesson-7.genruntimeconfig.cache
+C:\Users\user\Desktop\Lesson-7\Lesson-7\obj\Debug\net10.0\ref\Lesson-7.dll
